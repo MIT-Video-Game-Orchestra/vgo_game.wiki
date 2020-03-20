@@ -1,5 +1,3 @@
-Getting started: 
-
 The fastest way to begin developing is to create your own mini world!
 
 1. Make your own branch
